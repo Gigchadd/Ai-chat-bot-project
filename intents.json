@@ -1,0 +1,131 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello", "hi", "hey", "good morning", "good afternoon", "good evening",
+        "hi there", "howdy", "what's up", "sup", "greetings", "hiya"
+      ],
+      "responses": [
+        "Hello! Welcome to our customer support. How can I help you today?",
+        "Hi there! I'm your AI support assistant. What can I do for you?",
+        "Hey! Great to see you. What do you need help with?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "talk later", "take care", "quit", "exit",
+        "that's all", "nothing else", "I'm done", "no more questions"
+      ],
+      "responses": [
+        "Thank you for reaching out! Have a wonderful day!",
+        "Goodbye! Feel free to come back if you need more help.",
+        "Take care! Our support team is always here for you."
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "where is my order", "track my order", "order status", "when will my order arrive",
+        "my order hasn't arrived", "order tracking", "check my order", "delivery status",
+        "where's my package", "shipment status", "order update", "shipping update"
+      ],
+      "responses": [
+        "To track your order, please provide your Order ID and I'll check the status right away!",
+        "I can help you track your order! Please share your Order ID (e.g., #ORD12345).",
+        "Let me look up your order! Please provide your Order ID and registered email."
+      ]
+    },
+    {
+      "tag": "complaint",
+      "patterns": [
+        "I want to file a complaint", "this is unacceptable", "I'm not happy",
+        "bad service", "complaint", "I have a problem", "this is terrible",
+        "worst experience", "I'm frustrated", "issue with service", "unhappy customer",
+        "I want to escalate", "raise a complaint", "not satisfied"
+      ],
+      "responses": [
+        "I'm sorry to hear about your experience! Please describe your issue and I'll make sure it reaches our senior team immediately.",
+        "I sincerely apologize for the inconvenience. Could you tell me more about what happened so I can help resolve it?",
+        "Your feedback matters to us. Please share the details of your complaint and we'll address it with top priority."
+      ]
+    },
+    {
+      "tag": "return_request",
+      "patterns": [
+        "I want to return", "return my product", "how to return", "return policy",
+        "refund request", "I need a refund", "exchange item", "replace my order",
+        "product is damaged", "wrong item received", "defective product", "cancel return"
+      ],
+      "responses": [
+        "To initiate a return, please provide your Order ID and reason for return. Returns are accepted within 30 days of delivery.",
+        "Our return policy allows returns within 30 days. Please share your Order ID and we'll process it right away!",
+        "I can help you with a return or exchange! Could you share your Order ID and describe the issue with the product?"
+      ]
+    },
+    {
+      "tag": "faq_hours",
+      "patterns": [
+        "what are your working hours", "when are you open", "support hours",
+        "24/7 support", "are you available", "customer service hours",
+        "what time do you close", "when can I reach you"
+      ],
+      "responses": [
+        "Our AI chatbot is available 24/7! For human agent support, we're available Mon–Sat, 9 AM to 6 PM IST.",
+        "I'm available around the clock! Human support agents are available Monday to Saturday, 9 AM–6 PM IST.",
+        "You can reach our AI support any time — I never sleep! Live agents are available Mon–Sat, 9 AM to 6 PM."
+      ]
+    },
+    {
+      "tag": "payment_issue",
+      "patterns": [
+        "payment failed", "unable to pay", "transaction declined", "payment problem",
+        "my payment didn't go through", "charge issue", "double charged", "billing issue",
+        "invoice problem", "payment not received"
+      ],
+      "responses": [
+        "I'm sorry about the payment issue! Please don't worry — your account is secure. Share your transaction ID and we'll resolve it within 24 hours.",
+        "Payment issues can be stressful! Please provide your transaction ID or order number so our team can investigate immediately.",
+        "Let me help with your payment concern. Could you share the transaction details and the amount involved?"
+      ]
+    },
+    {
+      "tag": "product_info",
+      "patterns": [
+        "tell me about your products", "what do you sell", "product details",
+        "do you have", "product catalog", "specifications", "features of",
+        "price of", "how much does", "product availability", "in stock"
+      ],
+      "responses": [
+        "I'd be happy to help with product information! Could you tell me the specific product you're interested in?",
+        "We have a wide range of products available. What specific product would you like to know about?",
+        "Sure! Please mention the product name or category and I'll provide all the details you need."
+      ]
+    },
+    {
+      "tag": "cancel_order",
+      "patterns": [
+        "cancel my order", "I want to cancel", "stop my order", "order cancellation",
+        "cancel purchase", "don't want it anymore", "cancel delivery"
+      ],
+      "responses": [
+        "I can help you cancel your order! Please share your Order ID. Note: orders can be cancelled within 2 hours of placement.",
+        "To cancel your order, please provide your Order ID. If it's already shipped, we'll arrange a return instead.",
+        "Sure, I'll help with the cancellation! Please share your Order ID and I'll check if it's still eligible."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you", "thanks", "thank you so much", "great help", "you're helpful",
+        "that helped", "perfect", "awesome", "wonderful", "brilliant"
+      ],
+      "responses": [
+        "You're very welcome! Is there anything else I can help you with?",
+        "Happy to help! Don't hesitate to reach out if you need anything else.",
+        "Glad I could assist! Have a great day!"
+      ]
+    }
+  ]
+}
